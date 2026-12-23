@@ -1,0 +1,7 @@
+# List of proxy IP:port pairs
+192.168.1.100:8080
+192.168.1.101:8080
+
+# List of target IP:port pairs
+10.0.0.5:12345
+10.0.0.6:12345
